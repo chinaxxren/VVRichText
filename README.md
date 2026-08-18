@@ -1,4 +1,5 @@
 
+
 # VVRichText 
 
 ## 关于 
@@ -57,6 +58,7 @@ avatarWidget.cornerBorderColor = [UIColor grayColor];
 ```obj-c
 [self addWidget:nameTextWidget];
 [self addWidget:contentTextWidget];
+[self addWidget:avatarWidget];
 ```
 
 * Cell高度计算
@@ -90,4 +92,4 @@ self.height = [self suggestHeightWithBottomMargin:15.0f];
 
 ## 集成
 
-* 通过`pod 'VVRichText'`集成到项目中 
+* 通过`pod 'VVRichText'`集成到项目中
